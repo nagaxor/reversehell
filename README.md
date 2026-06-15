@@ -154,10 +154,6 @@ The author assumes no responsibility for misuse.
 
 --------------------------------------------------
 
-Author
-
-Luscious8
-
 Security research focused on red team simulation and defensive awareness.
 ```
 
